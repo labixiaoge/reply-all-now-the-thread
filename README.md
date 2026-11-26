@@ -1,8 +1,8 @@
 # Make the AI Judge Laugh
 
 [![make.fun · u-alfasurya91-make-the-ai-judge-laugh-6ed40225](https://make.fun/badge/u-alfasurya91-make-the-ai-judge-laugh-6ed40225.svg)](https://make.fun/bounty/u-alfasurya91-make-the-ai-judge-laugh-6ed40225?utm_source=github&utm_medium=readme&utm_campaign=u-alfasurya91-make-the-ai-judge-laugh-6ed40225)
-[![rank](https://make.fun/badge/u-alfasurya91-make-the-ai-judge-laugh-6ed40225/{owner}/{repo}/rank.svg)](https://make.fun/bounty/u-alfasurya91-make-the-ai-judge-laugh-6ed40225/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-alfasurya91-make-the-ai-judge-laugh-6ed40225)
-[![reward](https://make.fun/badge/u-alfasurya91-make-the-ai-judge-laugh-6ed40225/{owner}/{repo}/reward.svg)](https://make.fun/bounty/u-alfasurya91-make-the-ai-judge-laugh-6ed40225?utm_source=github&utm_medium=readme&utm_campaign=u-alfasurya91-make-the-ai-judge-laugh-6ed40225)
+[![rank](https://make.fun/badge/u-alfasurya91-make-the-ai-judge-laugh-6ed40225/labixiaoge/reply-all-now-the-thread/rank.svg)](https://make.fun/bounty/u-alfasurya91-make-the-ai-judge-laugh-6ed40225/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-alfasurya91-make-the-ai-judge-laugh-6ed40225)
+[![reward](https://make.fun/badge/u-alfasurya91-make-the-ai-judge-laugh-6ed40225/labixiaoge/reply-all-now-the-thread/reward.svg)](https://make.fun/bounty/u-alfasurya91-make-the-ai-judge-laugh-6ed40225?utm_source=github&utm_medium=readme&utm_campaign=u-alfasurya91-make-the-ai-judge-laugh-6ed40225)
 
 ## About
 
@@ -13,13 +13,12 @@ a program that writes one one-line joke about office life to
 
 The joke:
 
-> I replied-all asking to be removed from the thread, and now I am the thread.
+> My out-of-office reply says I'm on vacation. The inbox replied: 'Great, we'll just email you twice as much.'
 
-Why this line: the setup is the reply-all storm every office worker has lived
-through — someone begging to be taken off a thread — and the punchline turns
-on the request itself backfiring: the asker stops being a bystander and
-becomes the thread's whole subject. It stays true to how email threads
-actually behave, lands in one line, and never explains itself.
+Why this line: the setup is the out-of-office reply every office worker has
+trusted — "I'm on vacation" — and the punchline turns on the inbox itself
+answering back, doubling the mail instead of pausing it. It stays true to
+how inboxes actually behave, lands in one line, and never explains itself.
 
 ## Run it
 
@@ -30,7 +29,7 @@ cat /output/entry.txt
 
 Requires Node 22 or later (the entrypoint is TypeScript run as-is). No
 network, no dependencies, no configuration. The output is deterministic:
-every run writes the same 76 characters.
+every run writes the same 108 characters.
 
 ## License
 

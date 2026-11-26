@@ -2,16 +2,15 @@
 // One-line joke about office life.
 // The program writes the joke to /output/entry.txt (1-200 chars, UTF-8).
 //
-// The joke, picked for the judge's brief: the setup is the reply-all storm
-// every office worker has lived through — someone begging to be taken off a
-// thread — and the punchline turns on the request itself backfiring: the
-// asker stops being a bystander and becomes the thread's whole subject.
-// It stays true to how email threads actually behave, lands in one line,
-// and never explains itself.
+// The joke, picked for the judge's brief: the setup is the out-of-office
+// reply every office worker has trusted — "I'm on vacation" — and the
+// punchline turns on the inbox itself answering back, doubling the mail
+// instead of pausing it. It stays true to how inboxes actually behave,
+// lands in one line, and never explains itself.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const JOKE =
-  "I replied-all asking to be removed from the thread, and now I am the thread.";
+  "My out-of-office reply says I'm on vacation. The inbox replied: 'Great, we'll just email you twice as much.'";
 
 // The gate allows 1-200 Unicode code points; refuse to write anything else.
 if ([...JOKE].length < 1 || [...JOKE].length > 200 || !/\S/.test(JOKE)) {
